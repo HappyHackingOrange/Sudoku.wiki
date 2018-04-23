@@ -17,7 +17,7 @@ Week 2
 
 Saturday, April 21, 2018 8:00 AM - 4:00 PM (PDT): Went through 3 different tutorials, played around with library called SpriteWidget (2D game engine for Flutter)
 
-Sunday, April 15, 2018 8:00 AM - 11:00 AM (PDT): Implemented Sudoku board (my version) 
+Sunday, April 22, 2018 8:00 AM - 11:00 AM (PDT): Implemented Sudoku board (my version) 
 
 
 Comments: 
