@@ -24,4 +24,4 @@ Comments:
 
 Total hours this week: 11
 
-Total hours on project: 11
+Total hours on project: 22
