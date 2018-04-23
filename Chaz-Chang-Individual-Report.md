@@ -12,5 +12,5 @@ Week 2
 4/20 9pm - 3am: Created 9x9 grid using Table widget. created borders for grid  
 4/21 11pm - 3am: Created text boxes using TextField widget. selecting TextField brings up number keyboard  
 Comments:  
-Total hours this week: 14
+Total hours this week: 14  
 Total hours on project: 22
