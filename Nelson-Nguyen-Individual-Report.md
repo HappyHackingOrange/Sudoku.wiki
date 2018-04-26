@@ -20,6 +20,10 @@ Week 3
 To-do: 
 -create individual counter per all 81 squares, 
 -add row that will act as the key of images. tap on image key. tap on sudoku board to change square to the last image key. 
+-add enabled boolean to each button
+-if disabled, change button UI to show this. (black out, color, etc)
+-create class to create each button with parameters: counter(Integer), enabled(Boolean)
+
 
 
 
