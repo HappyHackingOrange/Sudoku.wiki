@@ -9,14 +9,17 @@ Week 2
 ======
 4-21 3:00PM - 5:00PM: Get flutter project working properly, Designed sudoku image set
 4-22 7:30PM - 11:30PM: Work with flutter tutorials on tables, grid, and container views
+
 Total Hours this week: 6
 Total hours on project: 8
 
 
 Week 3
 ======
-4-24 1:00AM - 3:00AM: Create FlatButton that cycles through 9 image set. 
+4-24 1:00AM - 3:00AM: Create FlatButton that cycles through 9 image set
+
 4-25 3:00PM - 4:00PM: Incorporate FlatButton into Chaz's table code. Change FlatButton to IconButton
+
 To-do: 
 -create individual counter per all 81 squares, 
 -add row that will act as the key of images. tap on image key. tap on sudoku board to change square to the last image key. 
