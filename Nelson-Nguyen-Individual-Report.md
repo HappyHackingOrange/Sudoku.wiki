@@ -20,6 +20,8 @@ Week 3
 
 4-25 3:00PM - 4:00PM: Incorporate FlatButton into Chaz's table code. Change FlatButton to IconButton
 
+Comments: Issues with pushing/pulling code from github. for now, hosting code locally. 
+
 To-do: 
 -create individual counter per all 81 squares, 
 -add row that will act as the key of images. tap on image key. tap on sudoku board to change square to the last image key. 
