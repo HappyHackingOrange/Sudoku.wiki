@@ -14,3 +14,10 @@ Week 2
 Comments:  
 Total hours this week: 14  
 Total hours on project: 22
+
+Week 3
+======
+4/29 5am - 10am: Created board with 2d list, and added logic for computing conflicts  
+Comments:  
+Total hours this week: 5  
+Total hours on project: 27
