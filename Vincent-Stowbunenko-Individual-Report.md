@@ -25,3 +25,15 @@ Comments:
 Total hours this week: 11
 
 Total hours on project: 22
+
+Week 3
+======
+
+Sunday, April 29, 2018 8:00 PM - 11:00 PM (PDT): In progress of implementing buttons (reset, menu) 
+
+
+Comments: (need to add home page soon)
+
+Total hours this week: 3
+
+Total hours on project: 25
