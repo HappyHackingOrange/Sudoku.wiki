@@ -20,20 +20,13 @@ Week 3
 
 4-25 3:00PM - 4:00PM: Incorporate FlatButton into Chaz's table code. Change FlatButton to IconButton
 
-Comments: Issues with pushing/pulling code from github. for now, hosting code locally. 
+4-27 9:00AM - 10:00AM: resolved github issues by updating android studio IDE.
 
-To-do:
+4-29 6:00PM - 8:00PM: Resolved each button into its own counter. added key row to change each button
 
--create individual counter per all 81 squares, 
+Total Hours this week: 6
+Total hours on project: 14
 
--add row that will act as the key of images. tap on image key. tap on sudoku board to change square to the last image key. 
-
--add enabled boolean to each button
-
--if disabled, change button UI to show this. (black out, color, etc)
-
--create class to create each button with parameters: counter(Integer), enabled(Boolean)
-
-
-Total Hours this week: 
-Total hours on project: 
+Week 4
+=====
+5-2 : worked on HTML slide generator. research what makes Dart/Flutter Unique, to change project direction. 
