@@ -21,3 +21,13 @@ Week 3
 Comments:  
 Total hours this week: 5  
 Total hours on project: 27
+
+Week 4
+======
+5/1 5pm - 6pm: change method for computing conflicts to static  
+5/2 1am - 6am: wrapped container around KeyTable cells to highlight selected image, change imgList from 1d list to 2d list, wrapped container around table cells to highlight conflict boxes  
+5/3 7pm - 11pm: condensed duplicate code for tapping table cells, modify color highlighting logic in Table cells, implement reset  
+5/6 1pm - 3pm: worked on slides for overriding, hot reload, functional  
+Comments:  
+Total hours this week: 12  
+Total hours on project: 39
