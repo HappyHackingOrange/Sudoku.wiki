@@ -14,3 +14,25 @@ Week 2
 Comments:
 Total Hours This Week:5
 Total Hours On This Project: 6
+
+Week 3
+======
+4/24/2018 3:00PM - 4:00PM: Weekly team meeting, discussed that I need to work on getting the Sudoku board to function
+4/27/2018 5:00PM - 10:00PM: Worked on finding the logic for getting the Sudoku board to work. Tried implementing with 2D array with numbers, however kept getting rendering error. Pushed this code to Github.
+
+Comments:
+Total Hours This Week: 6
+Total Hours On This Project: 12
+
+Week 4
+======
+4/30/2018 1:15PM - 2:15PM Was able to solve the rendering dilemma by using a 1D array
+5/02/2018 2:00PM - 5:00PM Was able to implement the functionality to read off a board and have values on the board that was read be unchangeable. Pushed to Git.
+5/03/2018 3:00PM - 4:15PM Weekly meeting. Topic of Discussion slides, added topics into a spreadsheet for Nelson to add into the HTML slides.
+
+Comments:
+Total Hours This Week: 5
+Total Hours On This Project: 17
+
+
+
