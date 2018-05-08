@@ -38,6 +38,7 @@ Week 5
 ======
 5/08/2018 9:00AM-10:30AM Read up on Future and async, learn more about it. Added slide to the index.html
 5/08/2018 3:00PM-4:15PM Weekly meeting. Rearranged slides and deleted redundant ones. Assigned slides to talk about during presentation tomorrow.
+<br>
 
 Comments:
 Total Hours This Week: 2.5 
