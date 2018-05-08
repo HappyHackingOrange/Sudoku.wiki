@@ -33,8 +33,8 @@ Week 4
 5-  : added example template slides for teammates to use when adding new slides. 
 5-6 : fixed scrolling by changing the article type.
 
-Total Hours this week: 3.5
-Total hours on project: 17.5
+Total Hours this week: 5
+Total hours on project: 19
 
 Week 5
 =====
