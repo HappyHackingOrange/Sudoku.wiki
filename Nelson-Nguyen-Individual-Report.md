@@ -30,3 +30,12 @@ Total hours on project: 14
 Week 4
 =====
 5-2 : worked on HTML slide generator. research what makes Dart/Flutter Unique, to change project direction. 
+5-  : added example template slides for teammates to use when adding new slides. 
+5-6 : fixed scrolling by changing the article type.
+
+Total Hours this week: 3.5
+Total hours on project: 17.5
+
+Week 5
+=====
+5-7 : more styling of the html slides presentation
