@@ -38,4 +38,4 @@ Total hours on project: 19
 
 Week 5
 =====
-5-7 : more styling of the html slides presentation
+5-7 : added a bunch of more slides and information. reorganized slide order. researched styling.
